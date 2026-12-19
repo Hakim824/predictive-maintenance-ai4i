@@ -1,4 +1,5 @@
 # Machine Learning-Based Predictive Maintenance for Smart Manufacturing Systems
+**Live Interactive Dashboard:** [Launch Streamlit App](https://predictive-maintenance-ai4i-us8pittbwow9vi4heezbed.streamlit.app/)
 
 End-to-end, **leakage-free** predictive maintenance and reliability decision system built on the **UCI AI4I 2020 Predictive Maintenance Dataset**. Designed to bridge **Industrial Engineering, Reliability Engineering, and Explainable AI (XAI)**—featuring physics-informed feature engineering, imbalance-aware model benchmarking, cost-sensitive threshold optimization, SHAP explainability, and an interactive **Streamlit** maintenance-priority dashboard.
 
