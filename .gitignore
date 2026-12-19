@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Raw archive & OS clutter
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/

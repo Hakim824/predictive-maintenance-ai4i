@@ -1,0 +1,29 @@
+=== AI4I 2020 PREDICTIVE MAINTENANCE EDA SUMMARY ===
+Rows: 10,000 | Columns: 17
+Missing values: 0
+Healthy (0): 9,661 (96.61%)
+Failure (1): 339 (3.39%)
+
+Failure mode counts (overlap with Machine failure=1):
+  TWF: 46 total | 46 with Machine failure=1
+  HDF: 115 total | 115 with Machine failure=1
+  PWF: 95 total | 95 with Machine failure=1
+  OSF: 98 total | 98 with Machine failure=1
+  RNF: 19 total | 1 with Machine failure=1
+RNF anomaly (RNF=1 & Machine failure=0): 18 rows
+
+Failure rate by product variant (Type):
+  Type L: 235/6000 (3.92%)
+  Type M: 83/2997 (2.77%)
+  Type H: 21/1003 (2.09%)
+
+Mean values (Healthy vs Failure):
+                         Healthy_Mean  Failure_Mean  Diff_%
+Air temperature [K]            299.97        300.89    0.30
+Process temperature [K]        310.00        310.29    0.10
+Rotational speed [rpm]        1540.26       1496.49   -2.84
+Torque [Nm]                     39.63         50.17   26.59
+Tool wear [min]                106.69        143.78   34.76
+Temp_diff_K                     10.02          9.40   -6.16
+Power_W                       6244.55       7282.82   16.63
+Wear_Torque_minNm             4213.84       7187.94   70.58
