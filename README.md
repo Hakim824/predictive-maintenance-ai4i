@@ -19,7 +19,6 @@ End-to-end, **leakage-free** predictive maintenance and reliability decision sys
 - **Failure Rate by Product Quality (`Type`):** `L` = 3.92% (235/6,000) | `M` = 2.77% (83/2,997) | `H` = 2.09% (21/1,003)
 
 [outputs/figures/01_failure_overview.png]
-
 ## Physics-Informed Feature Engineering
 
 | Feature | Formula | Failure Mechanism | Mean Change on Failure |
@@ -42,7 +41,6 @@ Stratified 80/20 split (8,000 train / 2,000 test, `random_state=42`) with 5-Fold
 | LogisticRegression | 0.4586 | 0.4297 | 0.9385 | **0.8824** | 0.1791 | 0.2978 | 0.1423 | 0.8585 |
 
 [outputs/figures/05_model_comparison_curves.png]
-
 ## Cost-Sensitive Threshold Optimization (`HistGradientBoosting`)
 
 Illustrative industrial cost matrix: **FP = $500** (preventive inspection) | **FN = $10,000** (unplanned breakdown).
@@ -60,7 +58,6 @@ Illustrative industrial cost matrix: **FP = $500** (preventive inspection) | **F
 Top 6 features by mean $|\text{SHAP}|$: `Rotational speed [rpm]` (0.9015), `Tool wear [min]` (0.7384), `Torque [Nm]` (0.5824), **`Power_W` (0.5529)**, **`Temp_diff_K` (0.5409)**, and **`Wear_Torque_minNm` (0.4901)**.
 
 [outputs/figures/07_shap_summary.png]
-
 ## How to Run Locally
 
 ```bash
